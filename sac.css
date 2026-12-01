@@ -11,6 +11,12 @@ body {
     padding: 0;
 }
 
+.DarkMode {
+    background-color: #0c1711;
+    color: #b8a49c;
+
+}
+
 /* Header Styles */
 header {
     background-color: #F3E8EE;
