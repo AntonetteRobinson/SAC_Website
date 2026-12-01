@@ -260,9 +260,9 @@ nav ul li.dropdown {
 }
 
 .goal-card img {
+    display: block;
     width: 100%;
-    height: 170px;
-    object-fit: cover;
+    height: auto;
 }
 
 .goal-card-content {
@@ -369,9 +369,9 @@ nav ul li.dropdown {
 }
 
 .goal-hero img {
+    display: block;
     width: 45%;
-    height: 300px;
-    object-fit: cover;
+    height: auto;
     border-radius: 10px;
 }
 
