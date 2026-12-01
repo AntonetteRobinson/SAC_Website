@@ -1,6 +1,18 @@
 [
     {
-        "test": "this is some absolute bullshit text",
-        "test2": "this is even better bullshit text"
+        "img1": "assets/underwater.jpg",
+        "img2": "assets/climate.jpeg",
+        "img3": "assets/land.jpg",
+
+        "alt1": "underwater",
+        "alt2": "climate",
+        "alt3": "land",
+
+        "slideH2_1": "Life Under the Water",
+        "slideH2_2": "Climate Change",
+        "slideH2_3": "Life on Land",
+
+        "prev": "❮",
+        "next": "❯"
     }
 ]
