@@ -66,16 +66,17 @@ let changeSlide = function()
   }
 }
 
-let hamburger = document.querySelector('#hamburger');
-let showNav = function()
-{
-  document.querySelector('nav').classList.toggle('showNav');
-}
-hamburger.addEventListener('click', showNav);
+const hamburger = document.querySelector('.hamburger');
+const mobile_nav = document.querySelector('.mobile_nav');
+hamburger.addEventListener('click', function (){
+  mobile_nav.classList.toggle('is-active');
+})
+
 
 changeSlide();
 
 let JSON = document.querySelector(`#JSON`);
+
 
 const localJsonFile = "data.json";
 
@@ -84,14 +85,32 @@ document.addEventListener(`DOMContentLoaded`, ()=>{
   .then(response => response.json())
   .then(responseData =>{
     for (item of responseData){
-      const text = document.createElement('p');
-      text.textContent = item.test;
-      JSON.appendChild(text);
 
-      const text2 = document.createElement('p');
-      text2.textContent = item.test2;
-      JSON.appendChild(text2);
+      const img1 = document.createElement('img');
+      img1.src =item.img1;
+      img1.alt =item.alt1;
+      const slideH2_1 = document.querySelector('#slide_titles');
+      slideH2_1.textContent = item.slideH2_1;
+      slide1.appendChild(img1);
 
+      const img2 = document.createElement('img');
+      img2.src =item.img2;
+      img2.alt =item.alt2;
+      const slideH2_2 = document.querySelector('#slide_titles2');
+      slideH2_2.textContent = item.slideH2_2;
+      slide2.appendChild(img2);
+
+      const img3 = document.createElement('img');
+      img3.src =item.img3;
+      img3.alt =item.alt3;
+      const slideH2_3 = document.querySelector('#slide_titles3');
+      slideH2_3.textContent = item.slideH2_3;
+      slide3.appendChild(img3);
+
+      const prev = document.querySelector('.prev');
+      prev.textContent = item.prev;
+      const next = document.querySelector('.next');
+      next.textContent = item.next;
     }
   })
   .catch(error => console.error("Error fetching JSON data:", error));
