@@ -646,7 +646,16 @@ nav ul li.dropdown {
     color: white;
 }
 
+@media only screen and (min-width: 786px) {
+    .mobile_nav{
+        display: none;
+    }
 
+    .hamburger{
+        display: none;
+    }
+    
+}
 
 @media only screen and (max-width:786px){
     header h1{
