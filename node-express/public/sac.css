@@ -101,8 +101,6 @@ body {
     }
 
     .image_scroller img{
-        /* width: 1505px;
-        height: 535px; */
         display: block;
         margin-left: auto;
         margin-right: auto;
@@ -111,7 +109,7 @@ body {
 
     }
 
-    #slide_titles{
+    #slide_titles, #slide_titles2, #slide_titles3{
         position: absolute;
         top: 67%;
         right: 3%;
@@ -584,6 +582,71 @@ nav ul li.dropdown {
     background-color: #bacdb0;
 }
 
+.hamburger{
+    float: right;
+    top: 10px;
+    right: 0px;
+    position: fixed;
+    display: block;
+    width: 35px;
+    cursor: pointer;
+    height: 35px;
+    appearance: none;
+    background: none;
+    outline: none;
+    border: none;
+    z-index: 99;
+}
+
+.hamburger .bar, .hamburger:after, .hamburger:before {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 6px;
+    background-color: #475B63;
+    margin: 6px 0px;
+    transition: 0.4s;
+}
+
+
+
+.mobile_nav{
+    position: fixed;
+    top: 0;
+    left: 100%;
+    width: 50%;
+    min-height: 100vh;
+    display: block;
+    z-index: 98;
+    background-color: #5f8366;
+    padding-top: 120px;
+    transition: 0.4s;
+
+    a{
+        display: block;
+        text-align: center;
+        width: 100%;
+        max-width: 200px;
+        margin: 0 auto 16px;
+        padding: 12px 16px;
+        background-color: #fff;
+
+        color: black;
+        text-decoration: none;
+
+    }
+}
+
+.mobile_nav.is-active{
+    left: 50%;
+}
+
+.mobile_nav a:hover{
+    background-color: #475B63;
+    color: white;
+}
+
+
 
 @media only screen and (max-width:786px){
     header h1{
@@ -591,40 +654,17 @@ nav ul li.dropdown {
         
     }
 
-    
-    #hamburger{
-        width:15px;
-        display: block;
-        background-color: #bacdb0;
-        position: absolute;
-        top: 0px;
-        right:0px;
-        padding: 2%;
-        
-    }
 
     
     nav{
-        position: absolute;
-        background: none;
+       
         height: 0px;
-        overflow: hidden;
-        top: -10px;
-        right: 10px;
-
-    }
-
-    nav ul li{
-        display:block;
-        background-color: #bacdb0;
-        padding-bottom: 15px;
-        padding-top: 15px;
+        display: none;
         
+
     }
 
-    .showNav{
-        height: 300px;
-    }
+
 
 
     .image_scroller{
