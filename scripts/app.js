@@ -75,5 +75,8 @@ hamburger.addEventListener('click', showNav);
 
 changeSlide();
 
-
+function DarkMode() {
+  var element = document.body;
+element.classlist.toggle("DarkMode");
+}
 
