@@ -11,6 +11,53 @@ body {
     padding: 0;
 }
 
+/* Dark Mode Styles */
+.DarkMode {
+    background-color: #3c302f;
+    color: #cfcac8;
+}
+
+/* Dark Mode button styles and transitions */
+#dark-mode-toggle {
+    position: relative;
+    box-sizing: border-box;
+    width: 54px;
+    height: 24px;
+    padding: 0;
+    border: 3px solid #000;
+    border-radius: 999px;
+    background-color: #c9d2da;
+    cursor: pointer;
+    vertical-align: middle;
+}
+
+#dark-mode-toggle::before {
+    position: absolute;
+    top: 50%;
+    left: 1px;
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #454545;
+    content: "";
+    transform: translateY(-50%);
+    transition: transform 180ms ease, background-color 180ms ease;
+}
+
+body.DarkMode #dark-mode-toggle {
+    background-color: #454545;
+}
+
+body.DarkMode #dark-mode-toggle::before {
+    background-color: #c9d2da;
+    transform: translate(30px, -50%);
+}
+
+#dark-mode-toggle:focus-visible {
+    outline: 3px solid #475B63;
+    outline-offset: 3px;
+}
+
 @layer header {
     /* Header Styles */
     header {
@@ -25,6 +72,12 @@ body {
     
     }
 
+    /* Dark Mode Header Styles */
+    body.DarkMode header {
+    background-color: #3c302f;
+    color: #cfcac8;
+    }
+    
     #index_header{
         padding-bottom: 25px;
     }
@@ -56,6 +109,11 @@ body {
         
     }
 
+    /* Dark Mode Header Nav Styles */
+    body.DarkMode header>nav {
+    background-color: #3e5234;
+    }
+
     nav ul {
         list-style: none; 
         margin: 0;
@@ -77,11 +135,21 @@ body {
 
     }
 
+    /* Dark Mode Header Nav Link Styles */
+    body.DarkMode nav ul li a {
+        color: #cfcac8;
+    }
+
     nav ul li.active{
         border-bottom:3px solid #475B63;
         padding:0;
 
 
+    }
+
+    /* Dark Mode Header Nav Active Link Styles */
+    body.DarkMode nav ul li.active {
+        border-bottom:3px solid #cfcac8;
     }
 
 
@@ -174,17 +242,34 @@ footer {
     align-items: center;
 }
 
+/* Dark Mode Footer Styles */
+body.DarkMode footer {
+        background-color: #374d3b;
+    }
+
 footer p {
     font-size: 0.9em;
     color: #fff;
     margin-left: 25px;
     margin-right: 25px;
 }
+
+/* Dark Mode Footer Text Styles */
+body.DarkMode footer p {
+        color: #cfcac8;
+    }
+
 footer a:hover{
     background-color: #000000;
     color:#fff;
 
 }
+
+/* Dark Mode Footer Link Hover Styles */
+body.DarkMode footer a:hover{
+        background-color: #3c302f;
+        color: #cfcac8;
+    }
 
 #hamburger{
     display: none;
@@ -201,7 +286,17 @@ nav ul li.dropdown {
     text-decoration: none;
 }
 
+/* Dark Mode Development Link Styles */
+body.DarkMode .development-link {
+    color: #cfcac8;
+}
+
 .development-link:hover {
+    color: white;
+}
+
+/* Dark Mode Development Link Hover Styles */
+body.DarkMode .development-link:hover {
     color: white;
 }
 
@@ -216,6 +311,11 @@ nav ul li.dropdown {
     color: #475B63;
 }
 
+/* Dark Mode Dropdown Arrow Styles */
+body.DarkMode .dropdown-arrow {
+    color: #cfcac8;
+}
+
 /* this removes Safari's default arrow because it was messing up with the design */
 .dropdown-arrow::-webkit-details-marker {
     display: none;
@@ -227,6 +327,11 @@ nav ul li.dropdown {
 }
 
 .dropdown-arrow:hover {
+    color: white;
+}
+
+/* Dark Mode Dropdown Arrow Hover Styles */
+body.DarkMode .dropdown-arrow:hover {
     color: white;
 }
 
@@ -244,6 +349,12 @@ nav ul li.dropdown {
     z-index: 1000;
 }
 
+/* Dark Mode Dropdown Menu Styles */
+body.DarkMode .dropdown-menu {
+    background-color: #3c302f;
+    border: 1px solid #3e5234;
+}
+
 .dropdown-menu li {
     display: block;
     margin: 0;
@@ -257,8 +368,19 @@ nav ul li.dropdown {
     white-space: nowrap;
 }
 
+/* Dark Mode Dropdown Menu Link Styles */
+body.DarkMode .dropdown-menu li a {
+    color: #cfcac8;
+}
+
 .dropdown-menu li a:hover {
     background-color: #729B79;
+    color: white;
+}
+
+/* Dark Mode Dropdown Menu Link Hover Styles */
+body.DarkMode .dropdown-menu li a:hover {
+    background-color: #5f8366;
     color: white;
 }
 
@@ -380,6 +502,11 @@ nav ul li.dropdown {
     margin-bottom: 5px;
 }
 
+/* Dark Mode Section Label Styles */
+body.DarkMode .section-label {
+    color: #b9a69e;
+}
+
 .sdgs-hero h2 {
     font-size: 38px;
     margin: 5px 0 12px;
@@ -407,6 +534,11 @@ nav ul li.dropdown {
     transition: transform 0.2s;
 }
 
+/* Dark Mode Goal Card Styles */
+body.DarkMode .goal-card {
+    background-color: #3c302f;
+}
+
 .goal-card:hover {
     transform: translateY(-5px);
 }
@@ -428,10 +560,20 @@ nav ul li.dropdown {
     font-size: 14px;
 }
 
+/* Dark Mode Goal Card Content Span Styles */
+body.DarkMode .goal-card-content span {
+    color: #b9a69e;
+}
+
 .goal-card h3 {
     color: #475B63;
     font-size: 22px;
     margin: 5px 0 10px;
+}
+
+/* Dark Mode Goal Card Heading Styles */
+body.DarkMode .goal-card h3 {
+    color: #b9a69e;
 }
 
 .goal-card a {
@@ -443,8 +585,18 @@ nav ul li.dropdown {
     text-decoration: none;
 }
 
+/* Dark Mode Goal Card Link Styles */
+body.DarkMode .goal-card a {
+    color: #b9a69e;
+}
+
 .goal-card a:hover {
     color: #475B63;
+}
+
+/* Dark Mode Goal Card Link Hover Styles */
+body.DarkMode .goal-card a:hover {
+    color: #b9a69e;
 }
 
 
@@ -455,6 +607,11 @@ nav ul li.dropdown {
     padding: 30px;
     border-radius: 12px;
     text-align: center;
+}
+
+/* Dark Mode Bottom Message Styles */
+body.DarkMode .sdgs-bottom {
+    background-color: #3e5234;
 }
 
 .sdgs-bottom h2 {
@@ -508,6 +665,11 @@ nav ul li.dropdown {
     margin-bottom: 60px;
 }
 
+/* Dark Mode Goal Hero Styles */
+body.DarkMode .goal-hero {
+    background-color: #261e1d;
+}
+
 .goal-hero-text {
     flex: 1;
 }
@@ -542,6 +704,12 @@ nav ul li.dropdown {
     text-decoration: none;
 }
 
+/* Dark Mode Goal Button Styles */
+body.DarkMode .goal-button {
+    background-color: #5f8366;
+    color:white;
+}
+
 .goal-button:hover {
     background-color: #5f8366;
 }
@@ -568,6 +736,11 @@ nav ul li.dropdown {
     border-radius: 10px;
 }
 
+/* Dark mode goal facts styles */
+body.DarkMode .goal-facts {
+    background-color:#3e5234
+}
+
 .goal-facts h3 {
     margin-top: 0;
 }
@@ -575,6 +748,11 @@ nav ul li.dropdown {
 .goal-facts p {
     border-bottom: 1px solid #91aa87;
     padding-bottom: 8px;
+}
+
+/* Dark Mode Goal Facts Paragraph Styles */
+body.DarkMode .goal-facts p {
+    border-bottom: 1px solid #3e5234;
 }
 
 
@@ -598,8 +776,18 @@ nav ul li.dropdown {
     border-radius: 10px;
 }
 
+/* Dark Mode Impact Card Styles */
+body.DarkMode .impact-cards article {
+    background-color: #261e1d;
+}
+
 .impact-cards h3 {
     color: #729B79;
+}
+
+/* Dark Mode Impact Card Heading Styles */
+body.DarkMode .impact-cards h3 {
+    color: #b9a69e;
 }
 
 
@@ -621,6 +809,12 @@ nav ul li.dropdown {
 
 .action-section > div {
     flex: 1;
+}
+
+/* Dark Mode Action Section Styles */
+body.DarkMode .action-section {
+    background-color:#263220;
+    color: #e1d7d2;
 }
 
 .action-label {
@@ -658,8 +852,19 @@ nav ul li.dropdown {
     text-decoration: none;
 }
 
+/* Dark Mode Other Goals Link Styles */
+body.DarkMode .other-goals a {
+    background-color: #261e1d;
+    color: #b9a69e;
+}
+
 .other-goals a:hover {
     background-color: #bacdb0;
+}
+
+/* Dark Mode Other Goals Link Hover Styles */
+body.DarkMode .other-goals a:hover {
+    background-color: #3e5234;
 }
 
 .hamburger{
