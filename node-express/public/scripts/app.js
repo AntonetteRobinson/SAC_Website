@@ -117,8 +117,3 @@ document.addEventListener(`DOMContentLoaded`, ()=>{
   })
   .catch(error => console.error("Error fetching JSON data:", error));
 })
-
-function DarkMode() {
-  const isDarkMode = document.body.classList.toggle("DarkMode");
-  document.querySelector("#dark-mode-toggle").setAttribute("aria-pressed", isDarkMode);
-}
