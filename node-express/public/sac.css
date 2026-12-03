@@ -401,6 +401,10 @@ body.DarkMode .dropdown-menu li a:hover {
     border-radius: 12px;
 }
 
+body.DarkMode #myForm {
+    background-color: #261e1d
+}
+
 #myForm fieldset {
     border: none;
     min-width: 0;
