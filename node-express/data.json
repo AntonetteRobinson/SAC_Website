@@ -1,0 +1,31 @@
+{   
+    "slideshow": [
+        {
+            "img1": "assets/underwater.jpg",
+            "img2": "assets/climate.jpeg",
+            "img3": "assets/land.jpg",
+
+            "alt1": "underwater",
+            "alt2": "climate",
+         "alt3": "land",
+
+            "slideH2_1": "Life Under the Water",
+            "slideH2_2": "Climate Change",
+            "slideH2_3": "Life on Land",
+
+            "prev": "❮",
+            "next": "❯"
+        }
+],
+
+
+    "newsletter": {
+        "heading" : "Keep up with us!",
+        "subheading" : "Sign up to our newsletter to keep up to date with our organisation!",
+        "formLegend": "Sign Up",
+        "firstNameLabel": "First name*:",
+        "lastNameLabel": "Last name*:",
+        "emailLabel": "E-mail*:",
+        "messageLabel": "Any additional comments?"
+    }
+}
