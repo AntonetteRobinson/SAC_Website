@@ -8,37 +8,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="sac.css">
+    <script src="scripts/form.js" defer></script>
 </head>
 
 <body>
     <header>
-        <h1> Sustainability Advisory Committee</h1>
-        <nav>
+        <h1> SAC</h1>
+        <p>Sustainability Advisory Committee </p>
+        
+        <nav class ="" >
             <ul>
-                <li><a href="index.html">Home</a></li>
+                <li class ="active"><a href="index.html">Home</a></li>
                 <li><a href="sdgs.html">Development Goals</a></li>
                 <li><a href="teampage.html">Team Page</a></li>
                 <li><a href="newsletter.html">Newsletter</a></li>
             </ul>
+        </nav>
     </header>
-    <main>
-    <h3>Keep up with us!</h3>
 
-    <h4>Sign up to our newsletter to keep up to date with our organisation!</h4>
+    <button class="hamburger">
+            <div class="bar"></div>
+        </button>
+
+    <nav class="mobile_nav">
+        <ul>
+            <li class ="active"><a href="index.html">Home</a></li>
+            <li><a href="sdgs.html">Development Goals</a></li>
+            <li><a href="teampage.html">Team Page</a></li>
+            <li><a href="newsletter.html">Newsletter</a></li>
+        </ul>
+    </nav>
+    <main>
+    <h3 id ="newsletterHeading"></h3>
+    <h4 id ="newsletterSubheading"></h4>
     <section>
         <form id = "myForm">
             <fieldset>
-                <legend>Sign Up</legend>
-                <label for="name">Name*:</label>
-                <input type="text" id="name" name="Name">
-                <label for="Email">E-mail*:</label>
-                <input type="email" id="Email" name="Email">
-                <input type="submit" id="signUp" value="Submit">
+                <legend id ="newsletterLegend"></legend>
+                <label for="fname" id ="newsletterFirstName"></label>
+                <input type="text" id="fname" name="fName" required>
+                <label for="lname" id ="newsletterLastName"></label>
+                <input type="text" id="lname" name="lName" required>
+                <label for="Email" id = "newsletterEmail"></label>
+                <input type="email" id="Email" name="Email" required>
+                <label for="Message" id ="newsletterMessage"></label>
+                <textarea id = "messageInput" name="messageInput"></textarea>
                 <p class="confirmMessage">* Required field</p>
+                <input type="submit" id="signUp" value="Submit">
             </fieldset>
         </form>
     </section>
-
     </main>
 
     <footer>

@@ -19,8 +19,7 @@ body {
         text-align: left;
         height: 100px;
         padding-bottom: 50px;
-        position: sticky;
-        top: 0;
+        position: relative;
         z-index: 1;
 
     
@@ -263,20 +262,101 @@ nav ul li.dropdown {
     color: white;
 }
 
+/* NEWSLETTER CSS */
+.newsletterPage h3 {
+    text-align: center;
+    font-size: 32px;
+}
 
+.newsletterPage h4 {
+    text-align: center;
+    font-weight: normal;
+}
 
+#myForm {
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+}
 
+#myForm fieldset {
+    border: none;
+    min-width: 0;
+}
 
+#myForm legend {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: center;
+    margin: 0 auto 20px;
+}
 
+#myForm label {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    margin: 15px 0 6px 10%;
+    padding: 0;
+    text-align: left;
+    box-sizing: border-box;
+}
 
+#myForm input[type="text"],
+#myForm input[type="email"] {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    margin: 0 0 0 10%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 6px;
+    background-color: #F9F9F9;
+}
 
+#myForm #messageInput {
+    display: block;
+    width: 80%;
+    max-width: 900px;
+    height: 120px;
+    margin: 0 0 0 10%;
+    padding: 13px;
+    box-sizing: border-box;
+    border: 1px solid black;
+    border-radius: 6px;
+    background-color: #F9F9F9;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    resize: vertical;
+}
 
+#myForm input[type="submit"] {
+    display: block;
+    width: 20%;
+    min-width: 100px;
+    padding: 13px;
+    margin: 30px auto 0;
+    background-color: #729B79;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
 
+#myForm input[type="submit"]:hover {
+    background-color: #5f8366;
+}
 
-
-
-
-
+#myForm .confirmMessage {
+    width: 80%;
+    max-width: 900px;
+    margin: 15px 0 0 10%;
+    padding: 0;
+    text-align: left;
+    font-size: 13px;
+    color: red;
+    box-sizing: border-box;
+}
 
 
 /* DEVELOPMENT GOALS MAIN PAGE */
@@ -715,6 +795,29 @@ nav ul li.dropdown {
         display: inline-block;
         width:250px;
         text-align: center;
+    }
+
+    /*Newsletter Media CSS*/
+    #myForm label{
+        width: 95%;
+    }
+    #myForm input[type="text"]{
+        width: 95%;
+    }
+    #myForm input[type="email"]{
+        width: 95%;
+    }
+    #myForm .confirmMessage {
+        width: 95%;
+    }
+    #myForm input[type="submit"] {
+        width: 40%;
+    }
+    #myForm #messageInput {
+        width: 80%;
+        margin-left: 10%;
+        margin-right: 0;
+        height: 120px;
     }
 }
 

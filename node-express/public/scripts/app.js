@@ -68,9 +68,11 @@ let changeSlide = function()
 
 const hamburger = document.querySelector('.hamburger');
 const mobile_nav = document.querySelector('.mobile_nav');
-hamburger.addEventListener('click', function (){
-  mobile_nav.classList.toggle('is-active');
-})
+if (hamburger && mobile_nav) {
+    hamburger.addEventListener('click', function (){
+        mobile_nav.classList.toggle('is-active');
+    });
+}
 
 
 changeSlide();
@@ -84,7 +86,7 @@ document.addEventListener(`DOMContentLoaded`, ()=>{
   fetch(localJsonFile)
   .then(response => response.json())
   .then(responseData =>{
-    for (item of responseData){
+    for (item of responseData.slideshow){
 
       const img1 = document.createElement('img');
       img1.src =item.img1;
