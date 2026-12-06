@@ -68,6 +68,7 @@ let changeSlide = function()
 
 const hamburger = document.querySelector('.hamburger');
 const mobile_nav = document.querySelector('.mobile_nav');
+
 if (hamburger && mobile_nav) {
     hamburger.addEventListener('click', function (){
         mobile_nav.classList.toggle('is-active');
@@ -117,5 +118,3 @@ document.addEventListener(`DOMContentLoaded`, ()=>{
   })
   .catch(error => console.error("Error fetching JSON data:", error));
 })
-
-

@@ -8,40 +8,24 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="sac.css">
+    <script src="scripts/darkMode.js" defer></script>
+    <script src="scripts/skeleton.js" defer></script>
 </head>
 
 <body>
 
-    <header>
-        <h1>SAC</h1>
-        <p>Sustainability Advisory Committee</p>
+    <header id="main-header">
 
-        <nav>
-            <ul>
-                <li><a href="index.html">Home</a></li>
-
-                <li class="dropdown">
-
-                    <a href="sdgs.html" class="development-link">Development Goals</a>
-
-                <details class="dropdown-details">
-                    <summary class="dropdown-arrow"></summary>
-
-                    <ul class="dropdown-menu">
-                        <li><a href="goal13.html">Climate Action</a></li>
-                        <li><a href="goal14.html">Life Below Water</a></li>
-                        <li><a href="goal15.html">Life on Land</a></li>
-                    </ul>
-                </details>
-
-                </li>
-
-                <li><a href="teampage.html">Team Page</a></li>
-
-                <li><a href="newsletter.html">Newsletter</a></li>
-            </ul>
-        </nav>
     </header>
+
+        <button class="hamburger">
+            <div class="bar"></div>
+        </button>
+
+    <nav class="mobile_nav">
+
+    </nav>
+
 
     <main class="goal-page">
 
@@ -57,7 +41,7 @@
                 <a href="#learn-more" class="goal-button">Learn More</a>
             </div>
 
-            <img src="assets/ClimateAction.png" alt="Climate Action">
+            <img src="assets/ClimateAction.jpg" alt="Climate Action">
         </section>
 
         <section class="goal-overview" id="learn-more">
@@ -153,9 +137,7 @@
     </main>
 
         <footer>
-            <p>Email: SAC@gmail.com</p>
-            <p>&copy; 2026 SAC. All rights reserved.</p>
-            <p>Telephone: +44-250-35895</p>
+
         </footer>
 
 </body>

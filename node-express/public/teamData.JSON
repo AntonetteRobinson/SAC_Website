@@ -1,0 +1,66 @@
+
+{
+    "heading": "Meet Our Team",
+    "description": "The people to make it happen.",
+
+    "members": [
+        {
+            "name": "Jun Mac",
+            "photo": "assets/jun.jpg",
+            "alt": "Jun Mac profile picture",
+            "bio": "Computer Science Student at the University of East Anglia.",
+            "role": "Team Lead",
+            "contributions": [
+                "Newsletter Development",
+                "Task Tracking"
+            ]
+        },        
+
+        {
+            "name": "Antonette Robinson",
+            "photo": "assets/ann.jpg",
+            "alt": "Antonette Robinson profile picture",
+            "bio": "Computer Science Exchange Student at the University of East Anglia.",
+            "role": "Developer",
+            "contributions": [
+                "Teampage development",
+                "Design and layout"
+            ]
+        },
+
+        {
+            "name": "Aidan Hudson",
+            "photo": "assets/aidan.jpg",
+            "alt": "Aidan Hudson profile picture",
+            "bio": "Computer Science Student at the University of East Anglia.",
+            "role": "Developer",
+            "contributions": [
+                "Homepage development",
+                "Server-side scripting"
+            ]
+        },
+
+        {
+            "name": "Kalvin Basha",
+            "photo": "assets/fillerImage.jpg",
+            "alt": "Kalvin Basha profile picture",
+            "bio": "Computer Science Student at the University of East Anglia.",
+            "contributions": [
+                "SDGs page development",
+                "Testing and debugging"
+            ]
+        },
+        {
+            "name": "Aiden Fuller",
+            "photo": "assets/kalvin.jpg",
+            "alt": "Aiden Fuller profile picture",
+            "bio": "Computer Science and Business Student at the University of East Anglia.",
+            "role": "Developer",
+            "contributions": [
+                "SDGs page development",
+                "Dark mode implementation"
+            ]
+        }
+
+    ]
+}

@@ -1,0 +1,46 @@
+
+{
+    "header": {
+        "heading": "SAC",
+        "subtitle": "Sustainability Advisory Committee"
+    },
+
+    "navigation": [
+        {
+            "name": "Home",
+            "link": "index.html"
+        },
+        {
+            "name": "Development Goals",
+            "link": "sdgs.html",
+            "dropdown": [
+                {
+                    "name": "Climate Action",
+                    "link": "goal13.html"
+                },
+                {
+                    "name": "Life Below Water",
+                    "link": "goal14.html"
+                },
+                {
+                    "name": "Life on Land",
+                    "link": "goal15.html"
+                }
+            ]
+        },
+        {
+            "name": "Team Page",
+            "link": "teampage.html"
+        },
+        {
+            "name": "Newsletter",
+            "link": "newsletter.html"
+        }
+    ],
+
+    "footer": {
+        "copyright": "© 2024 Sustainability Advisory Committee. All rights reserved.",
+        "contact": "Telephone: +44 (0) 1603 591 000",
+        "email": "Email: SAC@gmail.com"
+    }
+}
