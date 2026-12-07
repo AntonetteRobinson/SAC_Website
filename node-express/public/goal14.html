@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="sac.css">
     <script src="scripts/darkMode.js" defer></script>
     <script src="scripts/skeleton.js" defer></script>
+    <script src="scripts/goal.js" defer></script>
 </head>
 
 <body>
@@ -26,113 +27,50 @@
 
     </nav>
 
-    <main class="goal-page">
-
-        <section class="goal-hero">
-
+    <main class="goal-page" data-goal-id="14">
+            <section class="goal-hero">
             <div class="goal-hero-text">
-                <p class="section-label">Sustainable Development Goal 14</p>
-
-                <h2>Life below water</h2>
-
-                <p>Committing to saving our oceans, its inhabitants both flora and fauna. </p>
-
+                <p class="section-label" id="goal-label"></p>
+                      <h2 id="goal-title"></h2>
+                <p id="goal-intro"></p>
                 <a href="#learn-more" class="goal-button">Learn More</a>
             </div>
-
-            <img src="assets\LifeBelowWater.jpg" alt="Life below water">
-        </section>
+                    <img id="goal-image" src="" alt="">
+            </section>
 
         <section class="goal-overview" id="learn-more">
-
-            <div>
+                <div>
                 <p class="section-label">The Challenge</p>
-
-                <h2>Why life below water Matters</h2>
-
-                <p>Life below water is important to our planet because it serves as our primary life support; producing over 50% of the Earth's oxygen means we can't live without it. </p>
-
-                <p>Goal 14 encourages urgent action to reduce the damage to our oceans, building a brigther future for the next generation.</p>
+                <h2 id="goal-challenge-heading"></h2>
+                <p id="goal-overview"></p>
+                     <p id="goal-context"></p>
             </div>
-
             <aside class="goal-facts">
                 <h3>Key Areas</h3>
-
-                <p>Plastic and chemical polution</p>
-                <p>Overfishing</p>
-                <p>Acidification</p>
-                <p>Coastal habitat destruction</p>
+                <div id="goal-key-areas"></div>
             </aside>
-
         </section>
 
         <section class="impact-section">
-
             <p class="section-label">The Impact</p>
             <h2>Who and What Does It Affect?</h2>
-
-            <div class="impact-cards">
-
-                <article>
-                    <h3>People</h3>
-
-                    <p>Destroying our oceans will decrease the amount of food on our plates causing famine for certain communities.</p>
-                </article>
-
-                <article>
-                    <h3>Nature</h3>
-
-                    <p>polutants are destroying our oceans, beautiful coral reefs and animals are suffering from our actions.</p>
-                </article>
-
-                <article>
-                    <h3>Our Future</h3>
-
-                    <p>Decisions made today will influence the oceans inherited by future generations.</p>
-                </article>
-
-            </div>
-
+               <div class="impact-cards" id="goal-impact"></div>
         </section>
 
         <section class="action-section">
-
             <div>
                 <p class="action-label">TAKE ACTION</p>
-
                 <h2>What Can We Do?</h2>
-
-                <p>Individual actions alone cannot solve ocean polution, but sustainable choices can support wider environmental efforts.</p>
+                <p id="goal-action-intro"></p>
             </div>
-
-            <div class="action-items">
-
-                <p><strong>01</strong> Stop using microplastics - swap disposable for reuseable, check cosmetics and laundry and flush only safe items.</p>
-
-                <p><strong>02</strong> Stop runoff and chemical polution - keep drains clean, pick up pet waste and maintain vehicles.</p>
-
-                <p><strong>03</strong> East and shop responsibly - buy lower-trophic seafood, don't buy marine souvenirs and use reef-safe sun protection.</p>
-
-                <p><strong>04</strong> Lower carbon and protect habitats - reduce energy and travel emissions, respect water and coastal spaces and join local cleanups.</p>
-
-            </div>
-
+                    <div class="action-items" id="goal-actions"></div>
         </section>
 
         <section class="other-goals">
-
             <p class="section-label">Continue Exploring</p>
-
             <h2>Other Development Goals</h2>
-
-            <div>
-                <a href="goal13.html">Goal 13<br><strong>Climate action →</strong></a>
-
-                <a href="goal15.html">Goal 15<br><strong>Life on Land →</strong></a>
-            </div>
-
+            <div id="other-goals-links"></div>
         </section>
-
     </main>
 
         <footer>

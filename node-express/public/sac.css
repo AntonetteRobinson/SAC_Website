@@ -301,6 +301,12 @@ body.DarkMode #dark-mode-toggle::before {
     font-size: 18px;
 }
 
+/* Dark Mode Team Card Front */
+body.DarkMode .member_front {
+    background-color: #261e1d;
+    color: #e1d7d2;
+}
+
 .member_back {
     transform: rotateY(180deg);
     background-color: #BACDB0;
@@ -313,6 +319,12 @@ body.DarkMode #dark-mode-toggle::before {
     gap: 15px;
 }
 
+/* Dark Mode Team Card Back */
+body.DarkMode .member_back {
+    background-color: #3e5234;
+    color: #e1d7d2;
+}
+
 .member_back h3 {
     color: #475B63;
     font-size: 14px;
@@ -322,10 +334,20 @@ body.DarkMode #dark-mode-toggle::before {
     border-bottom: 3px solid #729b79;
 }
 
+/* Dark Mode Team Card Headings */
+body.DarkMode .member_back h3 {
+    color: #b9a69e;
+    border-bottom-color: #5f8366;
+}
+
 .member_back h2 {
     color: #2E2C2F;
     font-size: 25px;
     margin: 0;
+}
+
+body.DarkMode .member_back h2 {
+    color: #e1d7d2;
 }
 
 .member_back li {
@@ -334,6 +356,10 @@ body.DarkMode #dark-mode-toggle::before {
     margin-bottom: 12px;
     padding-left: 20px;
     position: relative;
+}
+
+body.DarkMode .member_back li {
+    color: #e1d7d2;
 }
 
 .member_photo {
@@ -748,6 +774,17 @@ body.DarkMode .sdgs-bottom {
         flex-direction: column;
     }
 
+    .goal-hero {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .goal-hero img {
+        flex: 0 0 auto;
+        width: 100%;
+        max-width: 100%;
+    }
+
 }
 
 
@@ -806,7 +843,10 @@ body.DarkMode .goal-hero {
 
 .goal-hero img {
     display: block;
-    width: 100%;
+    felx: 0 1 50%;
+    width: 50%;
+    max-width:520px;
+    min-width: 0;
     height: auto;
     object-fit: contain;
     border-radius: 12px;
@@ -1013,6 +1053,13 @@ body.DarkMode .other-goals a:hover {
     background-color: #475B63;
     margin: 6px 0px;
     transition: 0.4s;
+}
+
+/* Dark Mode Hamburger Styles */
+body.DarkMode .hamburger .bar,
+body.DarkMode .hamburger:after,
+body.DarkMode .hamburger:before {
+    background-color: #cfcac8;
 }
 
 

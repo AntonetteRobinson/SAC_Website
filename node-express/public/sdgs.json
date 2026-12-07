@@ -1,0 +1,29 @@
+{
+  "page": {
+    "label": "Our Focus",
+    "title": "Sustainable Development Goals",
+    "intro": "The Sustainability Advisory Committee is focusing on three important global goals. Explore each one to learn about the challenges, why they matter, and how we can take action.",
+    "bottomTitle": "Small Actions. Wider Impact.",
+    "bottomText": "Sustainability depends on governments, organisations, communities and individuals working together."
+  },
+  "goals": [
+    {
+      "id": 13,
+      "title": "Climate Action",
+      "image": "assets/ClimateAction-clear.png",
+      "description": "Take urgent action to combat climate change and reduce its effects on people and the environment."
+    },
+    {
+      "id": 14,
+      "title": "Life Below Water",
+      "image": "assets/LifeBelowWater-Clear.png",
+      "description": "Protect oceans, marine ecosystems and the wildlife that depends on healthy waters."
+    },
+    {
+      "id": 15,
+      "title": "Life on Land",
+      "image": "assets/LifeOnLand-Clear.png",
+      "description": "Protect forests, biodiversity and natural habitats while supporting sustainable land use."
+    }
+  ]
+}

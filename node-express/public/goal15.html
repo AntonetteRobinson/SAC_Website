@@ -2,7 +2,7 @@
 <html lang="en">
 
 <head>
-    <title>Goal 14 - Life below water</title>
+    <title>Goal 15 - Life on Land</title>
     <meta name="author" content="Aiden Fuller">
     <meta name="description" content="team, organization, members">
     <meta charset="UTF-8">
@@ -10,6 +10,7 @@
     <link rel="stylesheet" href="sac.css">
     <script src="scripts/darkMode.js" defer></script>
     <script src="scripts/skeleton.js" defer></script>
+    <script src="scripts/goal.js" defer></script>
 </head>
 
 <body>
@@ -26,113 +27,50 @@
 
     </nav>
 
-    <main class="goal-page">
-
-        <section class="goal-hero">
-
+    <main class="goal-page" data-goal-id="15">
+            <section class="goal-hero">
             <div class="goal-hero-text">
-                <p class="section-label">Sustainable Development Goal 15</p>
-
-                <h2>Life on Land</h2>
-
-                <p>Protecting our land from climate change and harm, its inhabitants both flora and fauna. </p>
-
+                <p class="section-label" id="goal-label"></p>
+                <h2 id="goal-title"></h2>
+                      <p id="goal-intro"></p>
                 <a href="#learn-more" class="goal-button">Learn More</a>
             </div>
-
-            <img src="assets/LifeOnLand.jpg" alt="Life on Land">
+                <img id="goal-image" src="" alt="">
         </section>
 
-        <section class="goal-overview" id="learn-more">
-
+     <section class="goal-overview" id="learn-more">
             <div>
                 <p class="section-label">The Challenge</p>
-
-                <h2>Why life on land Matters</h2>
-
-                <p>Life on land is important to our planet because it is where we reside as humans, and get the majority of our food from. </p>
-
-                <p>Goal 15 encourages urgent action to reduce the pollution and damage to land building a brigther future for the next generation.</p>
+                <h2 id="goal-challenge-heading"></h2>
+                         <p id="goal-overview"></p>
+                <p id="goal-context"></p>
             </div>
-
             <aside class="goal-facts">
                 <h3>Key Areas</h3>
-
-                <p>Deforestation</p>
-                <p>Desertification</p>
-                <p>Biodiversity</p>
-                <p>Ecosystems</p>
+                       <div id="goal-key-areas"></div>
             </aside>
-
         </section>
 
-        <section class="impact-section">
-
+          <section class="impact-section">
             <p class="section-label">The Impact</p>
             <h2>Who and What Does It Affect?</h2>
-
-            <div class="impact-cards">
-
-                <article>
-                    <h3>People</h3>
-
-                    <p>Damaging our ecosystems will cause a decrease in biodiversity and therefore less for on everyone's plates.</p>
-                </article>
-
-                <article>
-                    <h3>Nature</h3>
-
-                    <p>Desertification is destroying our ecosystems, we are losing all of our beautiful landscapes and precious animals because of it.</p>
-                </article>
-
-                <article>
-                    <h3>Our Future</h3>
-
-                    <p>Decisions made today will influence the Land inherited by future generations.</p>
-                </article>
-
-            </div>
-
+         <div class="impact-cards" id="goal-impact"></div>
         </section>
 
-        <section class="action-section">
-
+    <section class="action-section">
             <div>
                 <p class="action-label">TAKE ACTION</p>
-
                 <h2>What Can We Do?</h2>
-
-                <p>Individual actions alone cannot solve loss of land, but sustainable choices can support wider environmental efforts.</p>
+                    <p id="goal-action-intro"></p>
             </div>
-
-            <div class="action-items">
-
-                <p><strong>01</strong> Reforestation - plant native trees so we can rebuild forests and create new forested areas to reduce carbon.</p>
-
-                <p><strong>02</strong> Sustainable agriculture - use different farming methods like crop rotation and reducing harmful pesticides to prevent soil erosion.</p>
-
-                <p><strong>03</strong> Increasing protected areas - enforcing national parks, wildlife reserves and freshwater areas to protect endangered species from poaching and habitat destruction.</p>
-
-                <p><strong>04</strong> Stricter laws and legislation - Making laws against illegal logging and wildlife trafficking to reduce the amount of harm done to our land.</p>
-
-            </div>
-
+            <div class="action-items" id="goal-actions"></div>
         </section>
 
         <section class="other-goals">
-
             <p class="section-label">Continue Exploring</p>
-
             <h2>Other Development Goals</h2>
-
-            <div>
-                <a href="goal13.html">Goal 13<br><strong>Climate action →</strong></a>
-
-                <a href="goal14.html">Goal 14<br><strong>Life on Land →</strong></a>
-            </div>
-
+                    <div id="other-goals-links"></div>
         </section>
-
     </main>
 
         <footer>
